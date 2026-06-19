@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview Simulator</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<div class="app">
+
+    <div class="sidebar">
+
+        <h2>Interview Stats</h2>
+
+        <div id="scoreboard"></div>
+
+        <button onclick="generateReport()">
+            Final Report
+        </button>
+
+        <div id="report"></div>
+
+    </div>
+
+    <div class="chat-container">
+
+        <div class="header">
+            AI Interview Simulator
+        </div>
+
+        <div id="chat-window">
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="role"
+                placeholder="Enter Role"
+            >
+
+            <button onclick="startInterview()">
+                Start
+            </button>
+
+            <textarea
+                id="answer"
+                placeholder="Type your answer..."
+            ></textarea>
+
+            <button onclick="submitAnswer()">
+                Send
+            </button>
+            <button onclick="nextQuestion()">
+                Next Question
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="/static/app.js"></script>
+
+</body>
+</html>
